@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "legacykill",
+  "name": "Legacy Kill Engine",
+  "version": "6.1.0+1.21.11",
+  "environment": "client",
+  "authors": [
+    "testmaster7"
+  ],
+  "description": "370 client-side kill animations, favorites and previews. Open with Right Shift or Mod Menu.\nMade by testmaster7\nDownload https://github.com/testmaster7/Legacy-Kill-Engine/releases/latest\nGitHub https://github.com/testmaster7/Legacy-Kill-Engine\nDiscord https://discord.gg/1989xcpvp",
+  "contact": {
+    "homepage": "https://github.com/testmaster7/Legacy-Kill-Engine/releases/latest",
+    "sources": "https://github.com/testmaster7/Legacy-Kill-Engine",
+    "issues": "https://github.com/testmaster7/Legacy-Kill-Engine/issues",
+    "discord": "https://discord.gg/1989xcpvp"
+  },
+  "icon": "assets/legacykill/icon.png",
+  "entrypoints": {
+    "client": [
+      "dev.testmaster7.kill.Engine"
+    ],
+    "modmenu": [
+      "dev.testmaster7.kill.Integration"
+    ]
+  },
+  "mixins": [
+    "legacykill.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "java": ">=21"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "legacykill.download": "https://github.com/testmaster7/Legacy-Kill-Engine/releases/latest",
+        "legacykill.discord": "https://discord.gg/1989xcpvp",
+        "legacykill.source": "https://github.com/testmaster7/Legacy-Kill-Engine"
+      }
+    }
+  }
+}

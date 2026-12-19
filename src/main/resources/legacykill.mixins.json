@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.testmaster7.kill.mixin","compatibilityLevel":"JAVA_21","client":["Events"],"injectors":{"defaultRequire":1}}
