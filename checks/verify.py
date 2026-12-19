@@ -7,7 +7,7 @@ with zipfile.ZipFile(sys.argv[1]) as jar:
     assert meta['environment']=='client' and meta['version']=='6.1.0+1.21.11'
     assert meta['depends']['minecraft']=='1.21.11'
     assert not any('Probe.class' in name for name in jar.namelist())
-    for name in ['Engine','Art','Cinema','Integration','Menu','Prefs','mixin/Events','Signature','Divine','Duel','Quest','Wild','Mecha','Veil']:
+    for name in ['Engine','Art','Cinema','Integration','Menu','Prefs','mixin/Events','Signature','Divine','Duel','Quest','Relics','Wild','Mecha','Veil']:
         assert jar.read('dev/testmaster7/kill/'+name+'.class')[:4]==bytes.fromhex('cafebabe')
     for png in ('icon','pixel'):
         assert jar.read('assets/legacykill/'+png+'.png').startswith(b'\x89PNG')

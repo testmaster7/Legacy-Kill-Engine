@@ -1,0 +1,182 @@
+{
+  "builds": {
+    "1.21": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.jar",
+      "sha256": "ac9686f20f8b37f0260a08d87cae09c3fefbaa76dacccee668a8159c37c93686",
+      "local_world_preview_ids": [
+        351,
+        370
+      ]
+    },
+    "1.21.1": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.1.jar",
+      "sha256": "6b1e8d69eadca99096c3aca33b05a9f1f5af9b4e036974189549a4df590f9709",
+      "local_world_preview_ids": [
+        351,
+        370
+      ]
+    },
+    "1.21.2": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.2.jar",
+      "sha256": "bdb340c3a78fda2993990704903e4102951ba379a9669464abcab1a9bf542580",
+      "local_world_preview_ids": [
+        351,
+        370
+      ]
+    },
+    "1.21.3": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.3.jar",
+      "sha256": "f739c17df0dd71cd980327f8feb24f533f4cf2fac9e0ac1531664ac56761c52d",
+      "local_world_preview_ids": [
+        351,
+        370
+      ]
+    },
+    "1.21.4": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.4.jar",
+      "sha256": "adf54e5c5b271a7e2132fe9583892c4c83aa3800c06b9dce746be1dc9723e51f",
+      "local_world_preview_ids": [
+        351,
+        370
+      ]
+    },
+    "1.21.5": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.5.jar",
+      "sha256": "426af9da196a9dd27f96952d3d65bab9177ab4a0e2c2584120410d0301f37d30",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "1.21.6": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.6.jar",
+      "sha256": "80fe51f40f625318e0728ed497149f2970260f66043d37ac64655a3313214a86",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "1.21.7": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.7.jar",
+      "sha256": "275645bcfbac5ce15c14392733b4ad5e4f2803df1d9b323e506dcf8f6d11c5a1",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "1.21.8": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.8.jar",
+      "sha256": "bf55eba7ffba91054330b5d12214d9f8c2ccf664e980c64a2f753b23a9c1d89f",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "1.21.9": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.9.jar",
+      "sha256": "2d82ff8aff99d138e0974fa261fa3344a311abd81519b2ee24e36229413c7174",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "1.21.10": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.10.jar",
+      "sha256": "7da0155abe4c40308dfa13b7af502507bf37059acebfbe7ee4f1760fcdb7e9a3",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "1.21.11": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc1.21.11.jar",
+      "sha256": "7e77402d4df759e4ecc16ef82a8c64d3b11bc9ec23a460447426487a56197684",
+      "local_world_preview_ids": [
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370
+      ]
+    },
+    "26.1": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc26.1.jar",
+      "sha256": "18d22ba49b8bbd5e1820ca40f2ce48cdc6d413adbe962180faa6db3ccf0fa873",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "26.1.1": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc26.1.1.jar",
+      "sha256": "68ed6de1714245442d54d8b2f455d2f246312df9e9e9a5ea1922e8550ee9c145",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "26.1.2": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc26.1.2.jar",
+      "sha256": "36a9957dd7c9f699579be2012645d6469ed039e1584bb1040ecc48177bf86438",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "26.2": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc26.2.jar",
+      "sha256": "96af782e6651746a4b6f0f771e66ca99aec93451e1cf3df12a4faa2baa2d3001",
+      "local_world_preview_ids": [
+        370
+      ]
+    },
+    "26.3": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc26.3.jar",
+      "sha256": "319224305e5070af4d4d54fcf3e78b355acfb1e9ca6d8e1418b510f50fa56e9b",
+      "local_world_preview_ids": [
+        351,
+        370
+      ]
+    },
+    "26.4": {
+      "jar": "Legacy-Kill-Engine-6.1.0-mc26.4.jar",
+      "sha256": "27688ebb7455ce33e181d71e6ee48e34e026dde7e793fddcfb324de22956c5d3",
+      "local_world_preview_ids": [
+        366,
+        370
+      ]
+    }
+  },
+  "geometry_1_21_11": [
+    "distinct geometry=370 peak vertices=78976 scene=83",
+    "distinct geometry=370 peak vertices=29016 scene=206"
+  ],
+  "active_samples_351_to_370_1_21_11": [
+    24,
+    25,
+    26,
+    35,
+    40,
+    28,
+    34,
+    31,
+    24,
+    34,
+    37,
+    34,
+    36,
+    36,
+    26,
+    35,
+    41,
+    40,
+    43,
+    60
+  ]
+}
